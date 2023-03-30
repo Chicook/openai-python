@@ -1,4 +1,5 @@
 #!/usr/bin/env python
+import utils.session
 import argparse
 import logging
 import sys
